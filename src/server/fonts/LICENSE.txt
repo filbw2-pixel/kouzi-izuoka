@@ -1,0 +1,4 @@
+Sawarabi Gothic (SawarabiGothic-Regular.ttf)
+Licensed under the SIL Open Font License, Version 1.1.
+Source: https://github.com/google/fonts/tree/main/ofl/sawarabigothic
+このフォントは提出PDFの日本語描画に使用しています（サブセット化して埋め込み）。
